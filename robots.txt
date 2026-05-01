@@ -1,0 +1,20 @@
+# Fichier robots.txt pour optimisation SEO
+# Ce fichier indique aux moteurs de recherche comment explorer votre site
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+
+# Crawler spécifiques
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://yoursite.com/sitemap.xml
